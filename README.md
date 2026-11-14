@@ -1,13 +1,13 @@
 ## Guia de Pandas
 
-Este material apresenta os códigos dos meus estudos de **[pandas](https://pandas.pydata.org/)**, a biblioteca de análise de dados do Python, [disponível no GitHub](https://github.com/syspone/Guia-de-Pandas).
+Este material apresenta os códigos dos meus estudos de **[pandas](https://pandas.pydata.org/)**, a biblioteca de análise de dados do Python, [disponível no GitHub](https://github.com/syspone/Pandas).
 
 **Autor:** [Cristian Matias de Souza](https://www.linkedin.com/in/cristiansouzaac/) - [@syspone](https://github.com/syspone)
 
 ### Estrutura do projeto
 
 ```
-Guia-de-Pandas/
+Pandas/
 ├── Dataset/              # bases de dados usadas nos exemplos
 │   ├── GazPrice.csv
 │   ├── gerentes_lojas.xlsx
