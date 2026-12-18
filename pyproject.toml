@@ -1,0 +1,7 @@
+[tool.ruff.lint.isort]
+# Módulos do próprio projeto: o Ruff passa a agrupá-los separados das bibliotecas de fora
+known-first-party = ["dados"]
+
+[tool.pyrefly]
+# Os notebooks importam o dados.py da própria pasta: o Pyrefly precisa procurar lá
+search-path = ["notebooks"]

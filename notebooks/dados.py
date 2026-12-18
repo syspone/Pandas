@@ -16,7 +16,7 @@ PASTA_DATASET = Path(__file__).resolve().parent.parent / "Dataset"
 
 
 def carregar_vendas() -> pd.DataFrame:
-    """100 mil vendas de produtos de tecnologia (aula 00)."""
+    """100 mil vendas de produtos de tecnologia (aula 04)."""
     return pd.read_csv(
         PASTA_DATASET / "vendas_tech.csv",
         # O arquivo foi salvo em UTF-8 (acentos como "São Paulo").
@@ -32,12 +32,12 @@ def carregar_vendas() -> pd.DataFrame:
 
 
 def carregar_gerentes() -> pd.DataFrame:
-    """Gerente e meta mensal de cada loja (aula 00)."""
+    """Gerente e meta mensal de cada loja (aula 04)."""
     return pd.read_excel(PASTA_DATASET / "gerentes_lojas.xlsx")
 
 
 def carregar_gaz_price() -> pd.DataFrame:
-    """Preços semanais de combustíveis da ANP, já com as datas convertidas (aula 03)."""
+    """Preços semanais de combustíveis da ANP, já com as datas convertidas (aulas 02 e 05)."""
     return pd.read_csv(
         PASTA_DATASET / "GazPrice.csv",
         parse_dates=["DATA INICIAL", "DATA FINAL"],
@@ -45,5 +45,5 @@ def carregar_gaz_price() -> pd.DataFrame:
 
 
 def carregar_pedidos() -> pd.DataFrame:
-    """43 pedidos de eletrodomésticos (aula 05)."""
+    """43 pedidos de eletrodomésticos (aula 03)."""
     return pd.read_csv(PASTA_DATASET / "Pedidos.csv")
