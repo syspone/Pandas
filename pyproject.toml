@@ -5,3 +5,7 @@ known-first-party = ["dados"]
 [tool.pyrefly]
 # Os notebooks importam o dados.py da própria pasta: o Pyrefly precisa procurar lá
 search-path = ["notebooks"]
+
+[tool.basedpyright]
+# Os cadernos importam o dados.py da própria pasta: o analisador do Cursor precisa procurar lá
+extraPaths = ["notebooks"]
